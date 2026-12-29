@@ -55,18 +55,6 @@ react-dojo/
 └── README.md             # You are here!
 ```
 
-## Purpose
-
-This is a **learning-first** repo — not a production-grade app.
-Every folder or component represents a concept or small app demonstrating a React feature.
-
-## Stack
-
-* **React** (Latest version)
-* **React Router DOM**
-* **ESLint + Prettier** (optional setup)
-* No external UI libraries (learning raw JSX & CSS where possible)
-
 ## Author
 
 vfb-dev — Turning ideas into web apps
